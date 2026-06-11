@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Florescer Floricultura</title>
+
+  <!-- Google Fonts: Playfair Display (display) + Lato (corpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================
+       CABEÇALHO / HEADER
+  ============================== -->
+  <header class="header">
+    <div class="header__inner container">
+
+      <!-- Logo / Nome da floricultura -->
+      <a href="#inicio" class="header__logo">
+        <span class="header__logo-icon" aria-hidden="true">✿</span>
+        Florescer
+      </a>
+
+      <!-- Navegação principal -->
+      <nav class="header__nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio">Início</a></li>
+          <li><a class="nav__link" href="#produtos">Produtos</a></li>
+          <li><a class="nav__link" href="#sobre">Sobre</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- =============================
+       HERO — Seção Principal
+  ============================== -->
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+
+    <!-- Decoração botânica de fundo (pura CSS) -->
+    <div class="hero__petal hero__petal--a" aria-hidden="true"></div>
+    <div class="hero__petal hero__petal--b" aria-hidden="true"></div>
+    <div class="hero__petal hero__petal--c" aria-hidden="true"></div>
+
+    <div class="hero__content container">
+      <!-- Inicial decorativa — assinatura visual da página -->
+      <span class="hero__drop-cap" aria-hidden="true">F</span>
+
+      <h1 class="hero__title" id="hero-title">
+        Flores que falam<br />
+        <em>o que as palavras não dizem</em>
+      </h1>
+      <p class="hero__subtitle">
+        Arranjos artesanais, buquês personalizados e plantas que encantam cada ambiente.
+        Da nossa estufa diretamente para o seu coração.
+      </p>
+      <a href="#contato" class="btn btn--primary">Faça seu Pedido</a>
+    </div>
+
+  </section>
+
+
+  <!-- =============================
+       PRODUTOS
+  ============================== -->
+  <section class="section produtos" id="produtos" aria-labelledby="produtos-title">
+    <div class="container">
+
+      <header class="section__header">
+        <span class="section__eyebrow">Nossa coleção</span>
+        <h2 class="section__title" id="produtos-title">Produtos em Destaque</h2>
+        <p class="section__lead">
+          Cada peça é preparada com amor, flores frescas e atenção a cada detalhe.
+        </p>
+      </header>
+
+      <!-- Grade de cards -->
+      <div class="cards-grid">
+
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=600&q=80"
+              alt="Buquê romântico de rosas vermelhas e flores silvestres"
+              loading="lazy"
+            />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Buquê Romântico</h3>
+            <p class="card__desc">
+              Rosas importadas, gypsophila e folhagens escolhidas a dedo para quem você ama.
+            </p>
+            <span class="card__price">R$ 149,90</span>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1490750967868-88df5691cc18?w=600&q=80"
+              alt="Arranjo floral primavera com flores coloridas"
+              loading="lazy"
+            />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Arranjo Primavera</h3>
+            <p class="card__desc">
+              Cores vibrantes de estação em um arranjo que ilumina qualquer ambiente.
+            </p>
+            <span class="card__price">R$ 189,00</span>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80"
+              alt="Planta suculenta em vaso artesanal de cerâmica"
+              loading="lazy"
+            />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Suculentas &amp; Cactos</h3>
+            <p class="card__desc">
+              Beleza e resistência em vasos artesanais de cerâmica, perfeitos para presentes.
+            </p>
+            <span class="card__price">R$ 59,90</span>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1487530811015-780f786e92df?w=600&q=80"
+              alt="Cesta de flores e folhagens tropicais"
+              loading="lazy"
+            />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Cesta Tropical</h3>
+            <p class="card__desc">
+              Folhagens e flores exóticas reunidas em uma cesta rústica de vime artesanal.
+            </p>
+            <span class="card__price">R$ 229,00</span>
+          </div>
+        </article>
+
+      </div><!-- /cards-grid -->
+    </div>
+  </section>
+
+
+  <!-- =============================
+       SOBRE A FLORICULTURA
+  ============================== -->
+  <section class="section sobre" id="sobre" aria-labelledby="sobre-title">
+    <div class="container sobre__inner">
+
+      <!-- Coluna de imagem -->
+      <figure class="sobre__figure">
+        <img
+          class="sobre__image"
+          src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80"
+          alt="Floricultura com flores variadas expostas em cestas e vasos"
+          loading="lazy"
+        />
+      </figure>
+
+      <!-- Coluna de texto -->
+      <div class="sobre__text">
+        <span class="section__eyebrow">Nossa história</span>
+        <h2 class="section__title" id="sobre-title">Com amor desde 2008</h2>
+        <p>
+          A <strong>Florescer Floricultura</strong> nasceu do sonho de Marina e Paulo Costa de levar
+          beleza e emoção a cada detalhe da vida das pessoas. O que começou como um pequeno espaço
+          no bairro Jardim das Rosas se transformou, ao longo de quinze anos, em referência de
+          qualidade e carinho no cuidado com flores.
+        </p>
+        <p>
+          Trabalhamos com fornecedores locais e importados, garantindo flores sempre frescas e
+          arranjos únicos, concebidos à mão por nossa equipe de floristas apaixonados. Cada buquê
+          conta uma história — e nos dedicamos a que seja a sua.
+        </p>
+        <p>
+          Acreditamos que uma flor dada no momento certo pode mudar um dia inteiro. É essa crença
+          que nos move todos os dias, da madrugada em que chegam as flores até o sorriso de quem
+          recebe o presente.
+        </p>
+        <a href="#contato" class="btn btn--secondary">Fale Conosco</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================
+       FORMULÁRIO DE CONTATO
+  ============================== -->
+  <section class="section contato" id="contato" aria-labelledby="contato-title">
+    <div class="container">
+
+      <header class="section__header">
+        <span class="section__eyebrow">Fale conosco</span>
+        <h2 class="section__title" id="contato-title">Faça seu Pedido</h2>
+        <p class="section__lead">
+          Preencha o formulário e nossa equipe entrará em contato em até 2 horas úteis.
+        </p>
+      </header>
+
+      <form class="form" action="#" method="post" novalidate>
+
+        <div class="form__row form__row--2col">
+          <!-- Nome -->
+          <div class="form__group">
+            <label class="form__label" for="nome">Nome completo</label>
+            <input
+              class="form__input"
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Ex.: Ana Oliveira"
+              required
+            />
+          </div>
+
+          <!-- E-mail -->
+          <div class="form__group">
+            <label class="form__label" for="email">E-mail</label>
+            <input
+              class="form__input"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="seu@email.com"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Telefone -->
+        <div class="form__group">
+          <label class="form__label" for="telefone">Telefone / WhatsApp</label>
+          <input
+            class="form__input"
+            type="tel"
+            id="telefone"
+            name="telefone"
+            placeholder="(44) 99999-0000"
+          />
+        </div>
+
+        <!-- Mensagem -->
+        <div class="form__group">
+          <label class="form__label" for="mensagem">Sua mensagem</label>
+          <textarea
+            class="form__textarea"
+            id="mensagem"
+            name="mensagem"
+            rows="5"
+            placeholder="Descreva seu pedido, data de entrega, orçamento..."
+            required
+          ></textarea>
+        </div>
+
+        <button class="btn btn--primary form__submit" type="submit">
+          Enviar Mensagem
+        </button>
+
+      </form>
+
+    </div>
+  </section>
+
+
+  <!-- =============================
+       RODAPÉ / FOOTER
+  ============================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <!-- Identidade -->
+      <div class="footer__brand">
+        <span class="footer__logo">✿ Florescer</span>
+        <p>Flores e emoções entregues com amor desde 2008.</p>
+      </div>
+
+      <!-- Informações de contato -->
+      <address class="footer__contact">
+        <h3 class="footer__heading">Onde estamos</h3>
+        <ul class="footer__list">
+          <li>📍 Rua das Orquídeas, 142 — Jardim das Rosas, Cianorte – PR</li>
+          <li>📞 (44) 3372-0042</li>
+          <li>✉️ contato@florescerfloricultura.com.br</li>
+          <li>🕗 Seg–Sáb: 8h às 18h | Dom: 9h às 13h</li>
+        </ul>
+      </address>
+
+      <!-- Links rápidos -->
+      <nav class="footer__nav" aria-label="Links do rodapé">
+        <h3 class="footer__heading">Acesso rápido</h3>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="#inicio">Início</a></li>
+          <li><a class="footer__link" href="#produtos">Produtos</a></li>
+          <li><a class="footer__link" href="#sobre">Sobre</a></li>
+          <li><a class="footer__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <!-- Linha de copyright -->
+    <div class="footer__copy">
+      <p>&copy; 2024 Florescer Floricultura. Todos os direitos reservados.</p>
+    </div>
+
+  </footer>
+
+</body>
+</html>
